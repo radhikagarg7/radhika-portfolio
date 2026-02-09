@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radhika Garg | Content Strategy & Insurance</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #f6f8ff 0%, #fff1fb 35%, #fffdf7 70%, #ffffff 100%);
+      color: #1a1a1a;
+      line-height: 1.7;
+      scroll-behavior: smooth;
+    }
+    a { color: #4f5dff; text-decoration: none; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      backdrop-filter: blur(14px);
+      background: rgba(255,255,255,0.75);
+      padding: 18px 10%;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    nav span { font-weight: 600; letter-spacing: 0.3px; }
+    nav a { margin-left: 26px; font-size: 14px; color: #cfd3ff; }
+
+    /* HERO */
+    header {
+      padding: 120px 10% 90px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 8px 20px;
+      border-radius: 40px;
+      background: linear-gradient(90deg, #4f5dff, #ff7ad9);
+      font-size: 13px; font-weight: 600; color: #ffffff;
+    }
+    .hero h1 { font-size: 54px; margin-top: 26px; line-height: 1.2; }
+    .hero p { margin-top: 26px; max-width: 560px; color: #d5d8ff; font-size: 17px; }
+    .cta-row { margin-top: 36px; }
+    .cta {
+      display: inline-block; padding: 14px 30px; border-radius: 14px;
+      background: linear-gradient(90deg, #4f5dff, #ff7ad9);
+      color: #ffffff; font-weight: 600; margin-right: 14px;
+      box-shadow: 0 12px 30px rgba(79,93,255,0.25);
+    }
+    .cta.secondary {
+      background: linear-gradient(90deg, #ffffff, #fff1fb);
+      border: 2px solid #ff7ad9;
+      color: #4f5dff;
+    }
+    .photo-placeholder {
+      width: 100%; height: 460px;
+      background: linear-gradient(135deg, #4f5dff, #ff7ad9, #ffd36e);
+      border-radius: 28px;
+      display: flex; align-items: center; justify-content: center;
+      color: #ffffff; font-weight: 600; font-size: 16px;
+    }
+
+    section { padding: 110px 10%; }
+    h2 { font-size: 38px; margin-bottom: 60px; background: linear-gradient(90deg, #4f5dff, #ff7ad9, #ffb703); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 36px;
+    }
+    .card {
+      background: linear-gradient(180deg, #ffffff, #f8f9ff);
+      padding: 38px;
+      border-radius: 26px;
+      border: 1px solid rgba(79,93,255,0.12);
+      box-shadow: 0 16px 40px rgba(79,93,255,0.12);
+    }
+
+    /* ACCORDION */
+    .accordion {
+      background: rgba(255,255,255,0.045);
+      border-radius: 24px; margin-bottom: 26px;
+      border: 1px solid rgba(255,255,255,0.08);
+      overflow: hidden;
+    }
+    .accordion-header {
+      padding: 28px 34px; cursor: pointer;
+      display: flex; justify-content: space-between;
+      font-weight: 500; color: #eef0ff;
+    }
+    .accordion-content {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.5s ease;
+      padding: 0 34px; color: #d5d8ff;
+    }
+    .accordion-content ul { padding-left: 18px; margin-bottom: 28px; }
+    .accordion.open .accordion-content { max-height: 700px; }
+
+    /* PORTFOLIO */
+    .portfolio-item span { font-size: 13px; font-weight: 600; color: #ff7ad9; }
+
+    /* BLOG */
+    .blog-card h3 { margin-bottom: 12px; }
+    .blog-card span { font-size: 13px; font-weight: 600; color: #4f5dff; }
+
+    footer {
+      padding: 70px 10%; text-align: center;
+      background: linear-gradient(90deg, #4f5dff, #ff7ad9);
+      color: #ffffff; font-size: 14px;
+    }
+
+    /* ANIMATIONS */
+    .fade { opacity: 0; transform: translateY(26px); transition: 0.9s ease; }
+    .fade.show { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span>Radhika Garg</span>
+  <div>
+    <a href="#work">Work</a>
+    <a href="#portfolio">Case Studies</a>
+    <a href="#insights">Insights</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="fade">
+  <div class="hero">
+    <span class="tag">Content Strategy · Insurance · Growth</span>
+    <h1>Designing content systems that drive clarity, trust, and growth.</h1>
+    <p>
+      I’m a content strategist in the insurance sector, currently working with Amalian & Reed across strategic and on‑field initiatives.
+      My work focuses on turning complex products, regulations, and ideas into content that educates, converts, and builds long‑term credibility.
+      I’m also pursuing my ECII and CIP Diploma programs to deepen my industry expertise.
+    </p>
+    <div class="cta-row">
+      <a class="cta" href="#portfolio">View case studies</a>
+      <a class="cta secondary" href="#" download>Download CV</a>
+    </div>
+  </div>
+  <div class="photo-placeholder">Add your portrait</div>
+</header>
+
+<section id="work" class="fade">
+  <h2>Professional Experience</h2>
+
+  <div class="accordion">
+    <div class="accordion-header">Amalian & Reed · Content Strategist (Current)</div>
+    <div class="accordion-content">
+      <ul>
+        <li>Leading content strategy and execution within the insurance sector.</li>
+        <li>Developing messaging aligned with products, compliance, and customer trust.</li>
+        <li>Supporting on‑field initiatives and business development through content.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <div class="accordion-header">First Principles Holding Company (FPGrowth) · Content Strategist</div>
+    <div class="accordion-content">
+      <ul>
+        <li>Built SEO‑led content systems across blogs, websites, emails, FAQs, and scripts.</li>
+        <li>Developed personas and content themes to support growth and conversions.</li>
+        <li>Collaborated cross‑functionally with marketing and leadership teams.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <div class="accordion-header">Target River · Copywriter</div>
+    <div class="accordion-content">
+      <ul>
+        <li>Delivered long‑form SEO pages and high‑impact advertising copy.</li>
+        <li>Created messaging for radio, TV, billboards, and digital campaigns.</li>
+        <li>Worked agency‑side with account and project management teams.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="fade">
+  <h2>Case Studies</h2>
+  <div class="grid">
+
+    <div class="card portfolio-item">
+      <h3>Noterro · Content Strategy for Practice Management Software</h3>
+      <span>Insurance · Healthcare · SaaS Content Strategy</span>
+      <p>
+        <strong>Challenge:</strong><br>
+        Noterro needed to position itself as a trusted, all-in-one practice management platform for clinics while educating practitioners on complex topics like billing, insurance claims, documentation, and operational efficiency — without overwhelming a non-technical audience.
+        <br><br>
+        <strong>Strategy:</strong><br>
+        I developed a content ecosystem focused on clarity and credibility. This included long-form educational blogs, product-aligned guides, infographics, content briefs, and thought leadership pieces that translated complex workflows (medical billing, insurance processing, EHRs, scheduling, and scribing) into practitioner-friendly language. Content was structured to support SEO, product adoption, and trust-building across multiple clinic verticals.
+        <br><br>
+        <strong>Execution:</strong><br>
+        • Blog posts and guides aligned with Noterro’s product features<br>
+        • Content clusters around billing, insurance claims, scheduling, productivity, and patient retention<br>
+        • Case studies, FAQs, and review-based content highlighting real practitioner outcomes<br>
+        • Infographics and educational assets designed for both marketing and in-clinic use
+        <br><br>
+        <strong>Impact:</strong><br>
+        The content helped position Noterro as an authority in practice management, supported organic traffic growth, improved product understanding among practitioners, and enabled sales and marketing teams with clear, educational assets that addressed real-world clinic pain points.
+      </p>
+    </div>
+
+    <div class="card portfolio-item">
+      <h3>SaaS & Growth Content</h3>
+      <span>SEO · Conversion · Brand Systems</span>
+      <p>Content strategies designed to support discovery, education, and conversion across SaaS products, with a focus on scalable systems rather than one-off pieces.</p>
+    </div>
+
+    <div class="card portfolio-item">
+      <h3>Editorial & Campaign Copy</h3>
+      <span>Long-form · Integrated campaigns</span>
+      <p>Story-driven editorial and campaign messaging across digital and traditional channels, balancing creativity with performance and brand consistency.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="insights" class="fade">
+  <h2>Blog</h2>
+  <p style="max-width:720px;margin-bottom:60px;">
+    I write about content strategy across regulated and high-context industries I’ve worked in — including insurance, healthcare SaaS, clinic operations, and growth-focused SaaS. These pieces reflect how I think about systems, trust, and long-term impact.
+  </p>
+
+  <div class="grid">
+
+    <div class="card blog-card">
+      <h3>Building Trust-First Content in the Insurance Sector</h3>
+      <span>Insurance · Content Strategy · Regulated Industries</span>
+      <p>
+        Insurance is an industry where content has consequences. Unlike consumer marketing, messaging in insurance must balance clarity, compliance, and trust — often for audiences already skeptical or overwhelmed.
+        <br><br>
+        In my work within the insurance sector, I’ve seen how overly promotional or jargon-heavy content erodes confidence rather than building it. Effective insurance content starts with education. It explains coverage, processes, and implications clearly, without oversimplifying or obscuring risk.
+        <br><br>
+        The most successful strategies focus on systems: consistent terminology, aligned documentation, and content journeys that anticipate user questions before they’re asked. In regulated industries, trust compounds — and content is often the first place it’s earned or lost.
+      </p>
+    </div>
+
+    <div class="card blog-card">
+      <h3>Simplifying Medical Billing & Insurance Claims for Clinics</h3>
+      <span>Healthcare · Insurance · Practice Management SaaS</span>
+      <p>
+        Medical billing and insurance claims remain one of the most operationally complex areas for clinics. Fragmented systems, inconsistent documentation, and manual follow-ups not only delay payments but add unnecessary stress for practitioners.
+        <br><br>
+        Through my work on practice management platforms like Noterro, I’ve focused on content that bridges clinical workflows and billing accuracy. When documentation, coding, and claims are treated as connected systems — rather than isolated tasks — clinics experience fewer denials and stronger cash flow predictability.
+        <br><br>
+        Content in this space must do more than explain features; it must help practitioners understand how better systems protect both revenue and compliance.
+      </p>
+    </div>
+
+    <div class="card blog-card">
+      <h3>How Digital Charting Is Changing Clinical Standards</h3>
+      <span>Healthcare · Documentation · Compliance</span>
+      <p>
+        Digital charting is often positioned as a time-saving tool, but its real impact is deeper. It reshapes how clinics think about accountability, continuity of care, and insurance validation.
+        <br><br>
+        In healthcare SaaS, I’ve worked on content that reframes charting as a strategic asset rather than an administrative burden. Structured templates, searchable records, and integrated notes reduce ambiguity — which matters enormously in audits, claims, and patient handovers.
+        <br><br>
+        Modern clinical standards are increasingly defined not just by care quality, but by how clearly that care is documented.
+      </p>
+    </div>
+
+    <div class="card blog-card">
+      <h3>Operational Systems as a Burnout Solution in Clinics</h3>
+      <span>Healthcare · Operations · Practitioner Well-being</span>
+      <p>
+        Burnout in clinics is often discussed at an individual level, yet the root cause is frequently systemic. Repetitive admin work, disconnected tools, and inefficient workflows quietly drain energy and attention.
+        <br><br>
+        Writing for clinic-focused SaaS has reinforced one insight for me: better systems protect people. When scheduling, documentation, and billing workflows are intuitive and connected, practitioners spend less time managing friction and more time practicing.
+        <br><br>
+        Operational clarity isn’t just a productivity metric — it’s a sustainability strategy.
+      </p>
+    </div>
+
+    <div class="card blog-card">
+      <h3>From SEO to Strategy: Content That Scales in SaaS</h3>
+      <span>SaaS · Growth · Content Systems</span>
+      <p>
+        Early-stage SaaS often treats content as a traffic lever. While SEO matters, scaling content requires a shift from volume to systems thinking.
+        <br><br>
+        Across SaaS and growth-focused roles, I’ve worked on content strategies that prioritize structure: topic clusters, internal education paths, and alignment between marketing, product, and sales. This approach ensures content remains useful long after publication.
+        <br><br>
+        Sustainable growth comes from content that evolves with the product — not content created in isolation.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="fade">
+  <h2>About</h2>
+  <div class="grid">
+    <div class="card">
+      <p>Bachelor’s in Communication & Psychology (University at Buffalo, SIM). Fluent in English, Hindi, and Nepali.</p>
+    </div>
+    <div class="card">
+      <p>SIM EQUIP Leadership Award recipient (2016–2018). Interests include football, ukulele, sketching, and swimming.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <p>Email: radhikaagarg1@gmail.com</p>
+</section>
+
+<footer>
+  © 2026 Radhika Garg · Built for long‑term growth
+</footer>
+
+<script>
+  document.querySelectorAll('.accordion-header').forEach(h => {
+    h.addEventListener('click', () => h.parentElement.classList.toggle('open'));
+  });
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('show');
+    });
+  });
+  document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
